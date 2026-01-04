@@ -1,0 +1,6 @@
+flask
+numpy
+opencv-python
+deepface
+tensorflow
+tf-keras
